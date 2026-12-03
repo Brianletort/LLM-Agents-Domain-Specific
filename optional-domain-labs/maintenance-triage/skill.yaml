@@ -1,0 +1,22 @@
+id: maintenance-triage
+version: "1.0.0"
+purpose: Prepare an inspection work order from a synthetic event. Do not control equipment or claim a repair.
+activation: domain is maintenance_triage
+required_inputs:
+  - asset
+  - event
+  - runbook
+evidence_requirements:
+  - asset record
+  - stored event
+  - approved runbook
+permitted_tools:
+  - lookup_asset
+  - lookup_asset_events
+  - retrieve_runbook
+  - save_work_order
+  - preview_work_order
+  - submit_work_order
+approval_boundary: submit_work_order requires confirmation. Verified means the lab stored a work order.
+stop_conditions: unknown asset, duplicate event id
+escalation: elena.vasquez

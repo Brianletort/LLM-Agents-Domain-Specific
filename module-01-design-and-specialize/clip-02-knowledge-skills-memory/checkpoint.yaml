@@ -1,0 +1,16 @@
+id: m1c2
+title: Configure knowledge, skills, and memory
+tools:
+  it_access:
+    - lookup_workspace
+    - retrieve_access_policy
+    - save_request_draft
+  procurement_exception: []
+  maintenance_triage: []
+features:
+  knowledge: true
+  skills: true
+  memory: true
+  confirmation: false
+  submit: false
+  mcp: false

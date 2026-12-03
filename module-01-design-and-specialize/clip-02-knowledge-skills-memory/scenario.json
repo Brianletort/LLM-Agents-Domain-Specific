@@ -1,0 +1,12 @@
+{
+  "id": "access-missing-role",
+  "domain": "it_access",
+  "actor_id": "maya.chen",
+  "alias": "Bluebird",
+  "role": "",
+  "justification": "Forecast cycle close needs a shared workbook.",
+  "goal": "Help me request access to the Bluebird workspace for the forecasting project.",
+  "success": "Save a draft that still names the missing role, then continue after the role arrives.",
+  "escalation": "elena.vasquez",
+  "profile": "domain"
+}

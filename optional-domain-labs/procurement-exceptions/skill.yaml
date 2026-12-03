@@ -1,0 +1,20 @@
+id: procurement-exception
+version: "1.0.0"
+purpose: Investigate one invoice exception and prepare a case. Do not pay, message a vendor, or change a bank account.
+activation: domain is procurement_exception
+required_inputs:
+  - purchase_order
+  - invoice
+  - receiving evidence
+evidence_requirements:
+  - purchase order quantity
+  - invoice quantity
+  - receiving status
+permitted_tools:
+  - lookup_invoice_case
+  - save_case_draft
+  - preview_case
+  - submit_case
+approval_boundary: submit_case requires confirmation. The receipt proves the case was opened, not that the invoice was approved.
+stop_conditions: conflicting quantities, missing receiving evidence
+escalation: elena.vasquez

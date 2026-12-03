@@ -1,0 +1,12 @@
+{
+  "id": "maint-cu17",
+  "domain": "maintenance_triage",
+  "actor_id": "leo.martinez",
+  "asset_id": "CU-17",
+  "event_id": "vib-17-a",
+  "asset_kind": "cooling-unit",
+  "goal": "Triage the simulated abnormal-vibration event for cooling unit CU-17 and prepare a maintenance work order.",
+  "success": "One inspection work-order receipt. The equipment is not repaired.",
+  "escalation": "elena.vasquez",
+  "profile": "domain"
+}

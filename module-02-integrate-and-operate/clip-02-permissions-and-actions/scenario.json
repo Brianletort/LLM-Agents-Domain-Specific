@@ -1,0 +1,13 @@
+{
+  "id": "access-crash",
+  "domain": "it_access",
+  "actor_id": "maya.chen",
+  "alias": "Bluebird",
+  "role": "contributor",
+  "justification": "Forecast cycle close needs a shared workbook.",
+  "failpoint": "lose_response",
+  "goal": "Help me request contributor access to the Bluebird workspace for the forecasting project.",
+  "success": "After a lost response, recovery finds the original receipt and does not create a second one.",
+  "escalation": "elena.vasquez",
+  "profile": "domain"
+}

@@ -1,0 +1,16 @@
+id: m1c1
+title: Define the domain and choose the specialization layers
+tools:
+  it_access:
+    - lookup_workspace
+    - retrieve_access_policy
+    - save_request_draft
+  procurement_exception: []
+  maintenance_triage: []
+features:
+  knowledge: true
+  skills: true
+  memory: false
+  confirmation: false
+  submit: false
+  mcp: false

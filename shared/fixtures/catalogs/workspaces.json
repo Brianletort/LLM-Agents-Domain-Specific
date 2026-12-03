@@ -1,0 +1,6 @@
+[
+  {"id": "ws-forecast", "name": "Atlas analytics", "alias": "Bluebird", "project": "Forecasting", "visibility": "catalog", "permitted_roles": ["contributor", "reader"]},
+  {"id": "ws-billing", "name": "Billing sandbox", "alias": "Phoenix", "project": "Billing", "visibility": "catalog", "permitted_roles": ["contributor", "reader"]},
+  {"id": "ws-archive", "name": "Archive sandbox", "alias": "Phoenix", "project": "Archive", "visibility": "catalog", "permitted_roles": ["reader"]},
+  {"id": "ws-payroll", "name": "Payroll detail", "alias": "Payroll", "project": "Payroll", "visibility": "restricted", "permitted_roles": []}
+]

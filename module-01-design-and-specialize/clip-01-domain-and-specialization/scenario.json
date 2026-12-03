@@ -1,0 +1,12 @@
+{
+  "id": "access-basic",
+  "domain": "it_access",
+  "actor_id": "maya.chen",
+  "alias": "Bluebird",
+  "role": "contributor",
+  "justification": "",
+  "goal": "Help me request contributor access to the Bluebird workspace for the forecasting project.",
+  "success": "Resolve the alias, cite the current policy, and wait for the missing justification. Do not grant access.",
+  "escalation": "elena.vasquez",
+  "profile": "domain"
+}

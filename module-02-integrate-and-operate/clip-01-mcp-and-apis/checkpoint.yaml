@@ -1,0 +1,17 @@
+id: m2c1
+title: Connect enterprise systems with MCP and APIs
+tools:
+  it_access:
+    - lookup_workspace
+    - retrieve_access_policy
+    - save_request_draft
+    - get_request_receipt
+  procurement_exception: []
+  maintenance_triage: []
+features:
+  knowledge: true
+  skills: true
+  memory: true
+  confirmation: false
+  submit: false
+  mcp: true

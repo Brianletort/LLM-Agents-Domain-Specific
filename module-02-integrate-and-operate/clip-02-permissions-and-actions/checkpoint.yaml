@@ -1,0 +1,19 @@
+id: m2c2
+title: Enforce permissions and control business actions
+tools:
+  it_access:
+    - lookup_workspace
+    - retrieve_access_policy
+    - save_request_draft
+    - preview_request
+    - submit_request
+    - get_request_receipt
+  procurement_exception: []
+  maintenance_triage: []
+features:
+  knowledge: true
+  skills: true
+  memory: true
+  confirmation: true
+  submit: true
+  mcp: true

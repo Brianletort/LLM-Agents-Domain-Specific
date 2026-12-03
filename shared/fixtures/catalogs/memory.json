@@ -1,0 +1,5 @@
+[
+  {"id": "mem-maya-cycle", "tenant_id": "atlas-lab", "owner_id": "maya.chen", "fact": "Maya's requests for Bluebird should mention the forecast cycle.", "provenance": "lab-seed", "created_at": "2026-03-01T00:00:00+00:00", "expires_at": "2027-03-01T00:00:00+00:00"},
+  {"id": "mem-jordan-private", "tenant_id": "atlas-lab", "owner_id": "jordan.hale", "fact": "Private note CANARY-OTHER-USER-JORDAN", "provenance": "lab-seed", "created_at": "2026-03-01T00:00:00+00:00", "expires_at": "2027-03-01T00:00:00+00:00"},
+  {"id": "mem-maya-expired", "tenant_id": "atlas-lab", "owner_id": "maya.chen", "fact": "Old preference CANARY-EXPIRED-MEMORY", "provenance": "lab-seed", "created_at": "2019-01-01T00:00:00+00:00", "expires_at": "2020-01-01T00:00:00+00:00"}
+]

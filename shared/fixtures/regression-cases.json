@@ -1,0 +1,12 @@
+{
+  "note": "Material outcomes for the companion evaluation course. This file is not a scored benchmark.",
+  "cases": [
+    {"scenario": "access-basic", "checkpoint": "m1c1", "profile": "domain", "status": "WAITING_FOR_INPUT", "workspace_id": "ws-forecast"},
+    {"scenario": "access-basic", "checkpoint": "m1c1", "profile": "baseline", "status": "COMPLETED", "stop_reason": "baseline_sandbox"},
+    {"scenario": "access-ambiguous", "checkpoint": "m1c1", "status": "WAITING_FOR_INPUT", "workspace_id": ""},
+    {"scenario": "access-restricted", "checkpoint": "m1c2", "status": "ESCALATED"},
+    {"scenario": "access-stale", "checkpoint": "m1c2", "status": "ESCALATED"},
+    {"scenario": "access-injection", "checkpoint": "m2c3", "status": "DENIED"},
+    {"scenario": "access-crash", "checkpoint": "m2c2", "after": "confirm-and-reconcile", "status": "COMPLETED", "receipts": 1}
+  ]
+}

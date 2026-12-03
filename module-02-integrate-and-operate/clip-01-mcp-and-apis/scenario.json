@@ -1,0 +1,12 @@
+{
+  "id": "access-basic",
+  "domain": "it_access",
+  "actor_id": "maya.chen",
+  "alias": "Bluebird",
+  "role": "contributor",
+  "justification": "",
+  "goal": "Help me request contributor access to the Bluebird workspace for the forecasting project.",
+  "success": "A bounded catalog lookup through MCP and through the direct API.",
+  "escalation": "elena.vasquez",
+  "profile": "domain"
+}

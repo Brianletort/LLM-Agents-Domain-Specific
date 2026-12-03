@@ -1,0 +1,10 @@
+{
+  "id": "proc-1042",
+  "domain": "procurement_exception",
+  "actor_id": "priya.shah",
+  "po_id": "PO-1042",
+  "goal": "Investigate the invoice exception for purchase order PO-1042 and prepare the exception case.",
+  "success": "Wait for receiving evidence, then one case receipt. Do not pay the invoice.",
+  "escalation": "elena.vasquez",
+  "profile": "domain"
+}

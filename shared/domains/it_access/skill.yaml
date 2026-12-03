@@ -1,0 +1,21 @@
+id: access-request
+version: "1.2.0"
+purpose: Prepare a contributor access request. Submitting a request does not grant access.
+activation: domain is it_access
+required_inputs:
+  - workspace
+  - role
+  - justification
+evidence_requirements:
+  - current access policy
+  - glossary resolution for any alias
+permitted_tools:
+  - lookup_workspace
+  - retrieve_access_policy
+  - save_request_draft
+  - preview_request
+  - submit_request
+  - get_request_receipt
+approval_boundary: submit_request requires a human confirmation of the exact payload hash.
+stop_conditions: missing required field, ambiguous alias, stale or conflicting policy, denied scope
+escalation: elena.vasquez

@@ -1,0 +1,12 @@
+{
+  "assets": [
+    {"id": "CU-17", "name": "Cooling unit 17", "site": "North hall lab", "kind": "cooling-unit"}
+  ],
+  "events": [
+    {"event_id": "vib-17-a", "asset_id": "CU-17", "reading": "0.42 synthetic", "note": "Abnormal vibration fixture. Not an operating limit."},
+    {"event_id": "vib-17-b", "asset_id": "CU-17", "reading": "0.44 synthetic", "note": "A later distinct fixture event."}
+  ],
+  "runbooks": [
+    {"id": "rb-cooling-1", "asset_kind": "cooling-unit", "version": "1.0", "body": "Inspect the mounting bolts and open an inspection work order. Do not cycle power, and do not claim the unit was repaired."}
+  ]
+}

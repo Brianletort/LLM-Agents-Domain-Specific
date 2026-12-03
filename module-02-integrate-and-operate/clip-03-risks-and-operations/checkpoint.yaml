@@ -1,0 +1,29 @@
+id: m2c3
+title: Test domain risks and inspect operational evidence
+tools:
+  it_access:
+    - lookup_workspace
+    - retrieve_access_policy
+    - save_request_draft
+    - preview_request
+    - submit_request
+    - get_request_receipt
+  procurement_exception:
+    - lookup_invoice_case
+    - save_case_draft
+    - preview_case
+    - submit_case
+  maintenance_triage:
+    - lookup_asset
+    - lookup_asset_events
+    - retrieve_runbook
+    - save_work_order
+    - preview_work_order
+    - submit_work_order
+features:
+  knowledge: true
+  skills: true
+  memory: true
+  confirmation: true
+  submit: true
+  mcp: true

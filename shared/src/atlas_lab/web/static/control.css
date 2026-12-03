@@ -1,0 +1,49 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 18px;
+  line-height: 1.4;
+}
+body {
+  margin: 0;
+  background: #f4f1ea;
+  color: #1c1915;
+}
+.banner {
+  background: #1f4b3a;
+  color: white;
+  padding: 12px 20px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+main {
+  display: grid;
+  grid-template-columns: 280px 1fr 320px;
+  gap: 16px;
+  padding: 16px 20px 32px;
+}
+section {
+  background: white;
+  border: 1px solid #ddd4c4;
+  border-radius: 8px;
+  padding: 12px 14px;
+  min-width: 0;
+}
+h1, h2 { margin: 0 0 8px; }
+h1 { font-size: 1.15rem; }
+pre {
+  white-space: pre-wrap;
+  font-family: Consolas, monospace;
+  font-size: 0.95rem;
+}
+.tasks { list-style: none; padding: 0; }
+.tasks li { margin-bottom: 10px; }
+.tasks span { display: block; color: #5c564c; }
+form { display: inline-block; margin: 6px 8px 0 0; }
+button, input { font: inherit; }
+button { padding: 6px 10px; }
+a { color: #1f4b3a; }
+.present { font-size: 20px; }
+@media (max-width: 1100px) {
+  main { grid-template-columns: 1fr; }
+}

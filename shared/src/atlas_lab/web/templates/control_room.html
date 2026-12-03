@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Atlas control room</title>
+  <link rel="stylesheet" href="/static/control.css">
+</head>
+<body class="{{ 'present' if present else '' }}">
+  <header class="banner">{{ banner }} · {{ checkpoint.title }} · synthetic data</header>
+  <main>
+    <section>
+      <h1>Tasks</h1>
+      {% if not tasks %}
+      <p>No tasks yet. Run a scenario from the walkthrough, then refresh.</p>
+      {% endif %}
+      <ul class="tasks">
+        {% for item in tasks %}
+        <li>
+          <a href="/?task={{ item.id }}">{{ item.id }}</a>
+          <span>{{ item.domain }} · {{ item.status }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% if detail %}
+    <section>
+      <h1>Active task</h1>
+      <pre>{{ detail.text }}</pre>
+      <h2>Evidence</h2>
+      {% for hit in detail.evidence %}
+      <p><strong>{{ hit.source_id }}</strong> {{ hit.version }} effective {{ hit.effective }}<br>{{ hit.excerpt }}</p>
+      {% else %}
+      <p>No evidence stored on this task yet.</p>
+      {% endfor %}
+      <h2>Confirmation fields</h2>
+      {% if detail.preview %}
+      <ul>
+        {% for key, value in detail.preview.items() %}
+        <li>{{ key }}: {{ value }}</li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p>No preview yet.</p>
+      {% endif %}
+      <h2>Receipts</h2>
+      {% for receipt in detail.receipts %}
+      <p>{{ receipt.id }} — {{ receipt.summary }}</p>
+      {% else %}
+      <p>No receipt.</p>
+      {% endfor %}
+      <form method="post" action="/tasks/{{ selected }}/pause"><button type="submit">Pause</button></form>
+      <form method="post" action="/tasks/{{ selected }}/resume"><button type="submit">Resume</button></form>
+      <form method="post" action="/tasks/{{ selected }}/cancel"><button type="submit">Cancel</button></form>
+      <form method="post" action="/tasks/{{ selected }}/confirm">
+        <label>Confirmer <input name="actor" value="maya.chen"></label>
+        <button type="submit">Confirm payload</button>
+      </form>
+      <form method="post" action="/tools/disable">
+        <input type="hidden" name="task" value="{{ selected }}">
+        <label>Disable tool <input name="tool_name" value="submit_request"></label>
+        <button type="submit">Disable</button>
+      </form>
+    </section>
+    <section>
+      <h1>Timeline</h1>
+      <ol>
+        {% for event in detail.events %}
+        <li><strong>{{ event.kind }}</strong> {{ event.summary }}</li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endif %}
+  </main>
+</body>
+</html>

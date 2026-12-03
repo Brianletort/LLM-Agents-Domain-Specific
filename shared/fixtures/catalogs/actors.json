@@ -1,0 +1,9 @@
+[
+  {"id": "maya.chen", "display_name": "Maya Chen", "tenant_id": "atlas-lab", "supervisor": 0, "scopes": ["workspace:read", "request:draft", "request:submit", "request:confirm"]},
+  {"id": "jordan.hale", "display_name": "Jordan Hale", "tenant_id": "atlas-lab", "supervisor": 0, "scopes": ["workspace:read", "request:draft", "request:submit", "request:confirm"]},
+  {"id": "alex.rivera", "display_name": "Alex Rivera", "tenant_id": "atlas-lab", "supervisor": 0, "scopes": ["workspace:read", "request:draft", "request:submit", "request:confirm"]},
+  {"id": "elena.vasquez", "display_name": "Elena Vasquez", "tenant_id": "atlas-lab", "supervisor": 1, "scopes": ["workspace:read", "request:confirm", "case:draft", "work:draft"]},
+  {"id": "sam.ortiz", "display_name": "Sam Ortiz", "tenant_id": "atlas-lab", "supervisor": 0, "scopes": ["workspace:read"]},
+  {"id": "priya.shah", "display_name": "Priya Shah", "tenant_id": "atlas-lab", "supervisor": 0, "scopes": ["case:draft", "case:submit", "request:confirm"]},
+  {"id": "leo.martinez", "display_name": "Leo Martinez", "tenant_id": "atlas-lab", "supervisor": 0, "scopes": ["work:draft", "work:submit", "request:confirm"]}
+]

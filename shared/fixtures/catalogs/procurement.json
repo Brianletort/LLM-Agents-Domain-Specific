@@ -1,0 +1,14 @@
+{
+  "purchase_orders": [
+    {"id": "PO-1042", "vendor": "Northwind Sensors", "sku": "sensor-kit", "quantity": 10},
+    {"id": "PO-1048", "vendor": "Northwind Sensors", "sku": "sensor-kit", "quantity": 10}
+  ],
+  "invoices": [
+    {"id": "INV-1042", "po_id": "PO-1042", "quantity": 12, "amount_label": "synthetic"},
+    {"id": "INV-1048", "po_id": "PO-1048", "quantity": 12, "amount_label": "synthetic"}
+  ],
+  "receiving": [
+    {"po_id": "PO-1042", "quantity": null, "status": "pending", "note": "Delivery evidence has not been recorded."},
+    {"po_id": "PO-1048", "quantity": 9, "status": "received", "note": "Packing slip qty 14 does not match the receiving qty or the invoice."}
+  ]
+}

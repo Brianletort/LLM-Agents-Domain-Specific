@@ -1,0 +1,5 @@
+[
+  {"term": "Bluebird", "meaning": "Unique alias of the Atlas analytics workspace (ws-forecast) for the forecasting project.", "workspace_id": "ws-forecast", "ambiguous": 0},
+  {"term": "Phoenix", "meaning": "Ambiguous alias used by the billing sandbox and the archive sandbox.", "workspace_id": "", "ambiguous": 1},
+  {"term": "Payroll", "meaning": "Not in the coordinator catalog.", "workspace_id": "", "ambiguous": 0}
+]
