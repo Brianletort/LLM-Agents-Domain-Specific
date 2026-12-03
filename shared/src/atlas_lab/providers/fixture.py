@@ -1,4 +1,4 @@
-"""Scripted next step for recordings.
+"""Scripted next step for fixture mode.
 
 The fixture is a stand-in for a model. It is labeled DETERMINISTIC FIXTURE.
 It never runs when the mode is live, and live never falls back to it.

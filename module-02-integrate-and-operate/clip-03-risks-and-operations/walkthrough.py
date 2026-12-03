@@ -65,10 +65,9 @@ def main() -> None:
     print(show_task(settings, denied))
     print()
 
-    # Step 5: The questions on the deployment slide. Read them, do not invent a score.
+    # Step 5: Deployment questions. Read them, do not invent a score.
     print("Step 5 — Deployment review")
     print("Owner and support, allowed data, retention and deletion, access review, who can pause or cancel.")
-    print("Return to the closing slide after this step. Do not end on the terminal.")
     print()
 
     # Extension: the other two workers, still on this runtime.
